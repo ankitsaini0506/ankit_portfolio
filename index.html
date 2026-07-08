@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ankit Saini — AI & Backend Developer</title>
+<meta name="description" content="Portfolio of Ankit Saini — AI & Backend Developer. Distributed systems, machine learning, cloud infrastructure and full-stack engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<header class="nav">
+  <a class="nav__logo" href="#home">AS<span class="dot">.</span></a>
+  <nav class="nav__links" id="navLinks">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#journey">Journey</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact" class="nav__cta">Contact</a>
+  </nav>
+  <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__glow"></div>
+  <p class="hero__hello reveal">Hello, I'm</p>
+  <h1 class="hero__name">
+    <span class="hero__first reveal">Ankit</span>
+    <span class="hero__last reveal">Saini</span>
+  </h1>
+  <div class="hero__photo reveal">
+    <img src="assets/ankit-cutout.webp" alt="Ankit Saini" fetchpriority="high">
+  </div>
+  <h2 class="hero__role reveal">
+    <span class="accent-script">AI &amp;</span><br>
+    <span class="hero__role-big">Backend Developer</span>
+  </h2>
+  <div class="hero__socials reveal">
+    <a href="https://github.com/ankitsaini0506" target="_blank" rel="noopener" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.25.45-2.28 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.09 0 4.42-2.7 5.39-5.27 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/in/ankit-saini-34011b30b/" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+    </a>
+    <a href="mailto:ankitsaini00000506@gmail.com" aria-label="Email">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13zm2.75-.25 7.25 5.8 7.25-5.8H4.75zM20 7.31l-7.37 5.9a1 1 0 0 1-1.26 0L4 7.31V18.5c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V7.31z"/></svg>
+    </a>
+  </div>
+  <a class="hero__resume reveal" href="assets/Ankit_Saini_Resume.pdf" target="_blank" rel="noopener">
+    Resume <span class="arr">↗</span>
+  </a>
+  <a class="hero__scroll" href="#about" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about section" id="about">
+  <div class="about__photo reveal">
+    <div class="about__photo-glow"></div>
+    <img src="assets/ankit-cutout.webp" alt="Ankit Saini" loading="lazy">
+  </div>
+  <div class="about__text">
+    <h2 class="section__title reveal"><span class="accent-script">Systems</span><br>Are My Craft</h2>
+    <p class="reveal">I'm a Computer Science (AI) undergraduate who likes building things from the inside out — a distributed SQL database in Rust, convolutional networks that catch deepfakes, and cloud infrastructure that actually ships. I care about how systems work under the hood, and I use that to build software that solves real problems.</p>
+    <p class="reveal">Currently exploring the intersection of machine learning and backend architecture, one project at a time.</p>
+    <a class="btn-pill reveal" href="assets/Ankit_Saini_Resume.pdf" target="_blank" rel="noopener">Resume <span class="arr">↗</span></a>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="projects section" id="projects">
+  <h2 class="section__title center reveal">I Build <span class="accent-script">Incredible</span><br>Systems</h2>
+
+  <div class="project reveal" data-num="01">
+    <a class="project__visual thumb--toydb" href="https://github.com/ankitsaini0506/toydb" target="_blank" rel="noopener" aria-label="toyDB source code">
+      <div class="term">
+        <div class="term__bar"><i></i><i></i><i></i><em>toydb — raft consensus</em></div>
+        <pre class="term__body">sql&gt; BEGIN;
+sql&gt; INSERT INTO nodes VALUES (5, 'leader');
+sql&gt; COMMIT;
+<span class="ok">✓ replicated to 3/3 nodes · ACID ok</span></pre>
+      </div>
+    </a>
+    <div class="project__info">
+      <span class="project__num">01</span>
+      <h3>toyDB — Distributed SQL Database</h3>
+      <p>A distributed SQL database in Rust: SQL query engine, ACID transactions, storage engine and Raft-based consensus for replication across nodes.</p>
+      <ul class="tags"><li>Rust</li><li>Raft</li><li>SQL Engine</li><li>ACID</li></ul>
+      <a class="project__link" href="https://github.com/ankitsaini0506/toydb" target="_blank" rel="noopener">Source Code <span class="arr">↗</span></a>
+    </div>
+  </div>
+
+  <div class="project reveal" data-num="02">
+    <a class="project__visual thumb--deepfake" href="https://github.com/ankitsaini0506/deepfake_image_detection" target="_blank" rel="noopener" aria-label="Deepfake detection source code">
+      <div class="scanface">
+        <div class="scanface__grid"></div>
+        <div class="scanface__line"></div>
+        <div class="scanface__tag scanface__tag--real">REAL 0.97</div>
+        <div class="scanface__tag scanface__tag--fake">FAKE 0.03</div>
+      </div>
+    </a>
+    <div class="project__info">
+      <span class="project__num">02</span>
+      <h3>Deepfake Image Detection</h3>
+      <p>A custom 6-block CNN trained to separate real faces from AI-generated ones — designed, debugged and tuned from scratch instead of leaning on transfer learning.</p>
+      <ul class="tags"><li>Python</li><li>TensorFlow</li><li>CNN</li><li>Computer Vision</li></ul>
+      <a class="project__link" href="https://github.com/ankitsaini0506/deepfake_image_detection" target="_blank" rel="noopener">Source Code <span class="arr">↗</span></a>
+    </div>
+  </div>
+
+  <div class="project reveal" data-num="03">
+    <a class="project__visual thumb--aws" href="https://github.com/ankitsaini0506/aws-cloud-projects" target="_blank" rel="noopener" aria-label="AWS cloud projects source code">
+      <div class="cloudmap">
+        <span class="node node--a">EC2</span>
+        <span class="node node--b">S3</span>
+        <span class="node node--c">VPC</span>
+        <span class="node node--d">IAM</span>
+        <svg class="cloudmap__wires" viewBox="0 0 300 180" preserveAspectRatio="none"><path d="M60 50 L150 90 L240 40 M150 90 L90 140 M150 90 L225 135"/></svg>
+      </div>
+    </a>
+    <div class="project__info">
+      <span class="project__num">03</span>
+      <h3>AWS Cloud Deployments</h3>
+      <p>Hands-on cloud infrastructure on AWS — EC2, S3, VPC and IAM — through real deployment scenarios: provisioning, networking and secure setup on free tier.</p>
+      <ul class="tags"><li>AWS</li><li>EC2 · S3</li><li>VPC</li><li>IAM</li></ul>
+      <a class="project__link" href="https://github.com/ankitsaini0506/aws-cloud-projects" target="_blank" rel="noopener">Source Code <span class="arr">↗</span></a>
+    </div>
+  </div>
+
+  <div class="project reveal" data-num="04">
+    <a class="project__visual thumb--sql" href="https://github.com/ankitsaini0506/distributed-sql-database" target="_blank" rel="noopener" aria-label="SQL Translator source code">
+      <div class="translate">
+        <div class="translate__box">"show top 5 customers by revenue"</div>
+        <div class="translate__arrow">⇄</div>
+        <div class="translate__box translate__box--code">SELECT name, SUM(total)…</div>
+      </div>
+    </a>
+    <div class="project__info">
+      <span class="project__num">04</span>
+      <h3>SQL Translator — Open Source</h3>
+      <p>Contribution to a popular open-source AI tool that converts natural language to SQL and back — prompt handling, API integration and UI work in a production codebase.</p>
+      <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>OpenAI API</li><li>Open Source</li></ul>
+      <a class="project__link" href="https://github.com/ankitsaini0506/distributed-sql-database" target="_blank" rel="noopener">Source Code <span class="arr">↗</span></a>
+    </div>
+  </div>
+
+  <div class="project reveal" data-num="05">
+    <a class="project__visual thumb--judge" href="https://github.com/falakmehra777/ONLINE-CODE-JUDGE" target="_blank" rel="noopener" aria-label="Online Code Judge source code">
+      <div class="leader">
+        <div class="leader__row"><b>1</b><span>tanmay_x</span><em>986</em></div>
+        <div class="leader__row leader__row--hl"><b>2</b><span>ankit.s</span><em>974</em></div>
+        <div class="leader__row"><b>3</b><span>dev_priya</span><em>931</em></div>
+        <div class="leader__verdict">✓ Accepted · 42ms</div>
+      </div>
+    </a>
+    <div class="project__info">
+      <span class="project__num">05</span>
+      <h3>Online Code Judge</h3>
+      <p>Built at Phantasia 3.0 (Bennett University, 24-hr national hackathon): a Java backend that compiles and runs submissions against test cases, with live leaderboard and history.</p>
+      <ul class="tags"><li>Java</li><li>MySQL</li><li>Hackathon</li><li>Full Stack</li></ul>
+      <a class="project__link" href="https://github.com/falakmehra777/ONLINE-CODE-JUDGE" target="_blank" rel="noopener">Source Code <span class="arr">↗</span></a>
+    </div>
+  </div>
+
+  <div class="project reveal" data-num="06">
+    <a class="project__visual thumb--siddhi" href="https://github.com/ankitsaini0506/SIDDHI" target="_blank" rel="noopener" aria-label="SIDDHI source code">
+      <div class="qrflow">
+        <div class="qrflow__qr">
+          <svg viewBox="0 0 21 21"><rect x="0" y="0" width="7" height="7"/><rect x="14" y="0" width="7" height="7"/><rect x="0" y="14" width="7" height="7"/><rect x="2" y="2" width="3" height="3" class="w"/><rect x="16" y="2" width="3" height="3" class="w"/><rect x="2" y="16" width="3" height="3" class="w"/><rect x="9" y="2" width="2" height="2"/><rect x="12" y="5" width="2" height="2"/><rect x="9" y="9" width="3" height="3"/><rect x="14" y="10" width="2" height="2"/><rect x="17" y="9" width="2" height="2"/><rect x="9" y="14" width="2" height="2"/><rect x="13" y="15" width="2" height="3"/><rect x="17" y="14" width="2" height="2"/></svg>
+        </div>
+        <div class="qrflow__steps"><span>Scan</span><span>Order</span><span>Approve</span><span>Pay ₹</span></div>
+      </div>
+    </a>
+    <div class="project__info">
+      <span class="project__num">06</span>
+      <h3>SIDDHI — Restaurant QR Ordering</h3>
+      <p>Full backend for a real restaurant client: QR-based table ordering with admin-approved carts, Razorpay payments and WhatsApp notifications — 96 REST endpoints.</p>
+      <ul class="tags"><li>Node.js</li><li>Supabase</li><li>Razorpay</li><li>Twilio</li></ul>
+      <a class="project__link" href="https://github.com/ankitsaini0506/SIDDHI" target="_blank" rel="noopener">Source Code <span class="arr">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<section class="journey section" id="journey">
+  <h2 class="section__title center reveal">My <span class="accent-script">Journey</span></h2>
+  <div class="journey__tabs reveal" role="tablist">
+    <button class="tab is-active" data-tab="edu" role="tab">Education 🎓</button>
+    <button class="tab" data-tab="events" role="tab">Hackathons ⚡</button>
+  </div>
+
+  <div class="timeline is-active" id="tab-edu">
+    <div class="tl reveal">
+      <span class="tl__when">2024 — 2028</span>
+      <h3>B.Tech CSE (Artificial Intelligence)</h3>
+      <span class="tl__where">Graphic Era (Deemed to be) University, Dehradun</span>
+      <p>Specialising in AI — machine learning, neural networks, NLP and computer vision — alongside core CS: algorithms, databases and systems programming. CGPA 7.85/10.</p>
+    </div>
+  </div>
+
+  <div class="timeline" id="tab-events">
+    <div class="tl reveal">
+      <span class="tl__when">2026</span>
+      <h3>Innovate Bharat Hackathon — Sharda University</h3>
+      <span class="tl__where">SCAE · Smart City Algorithm Engine</span>
+      <p>Built a smart-city planning engine: Java backend calling JNI-linked C algorithms for performance-critical route and resource computation, with a live dashboard.</p>
+    </div>
+    <div class="tl reveal">
+      <span class="tl__when">24-hour national hackathon</span>
+      <h3>Phantasia 3.0 — Bennett University</h3>
+      <span class="tl__where">Online Code Judge · Full Stack track</span>
+      <p>Shipped a working code judge in 24 hours — compilation sandbox, test-case evaluation, submission history and a live leaderboard.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="skills section" id="skills">
+  <h2 class="section__title center reveal">What I <span class="accent-script">Work With</span></h2>
+  <div class="skills__grid">
+    <div class="skillcard reveal">
+      <h3>AI / Machine Learning</h3>
+      <p>Neural networks, NLP and computer vision — from data wrangling to trained, evaluated models.</p>
+      <ul class="tags"><li>Python</li><li>TensorFlow</li><li>PyTorch</li><li>Scikit-learn</li><li>NumPy</li><li>Pandas</li></ul>
+    </div>
+    <div class="skillcard reveal">
+      <h3>Backend & Systems</h3>
+      <p>APIs, databases and systems-level code — comfortable from HTTP routes down to storage engines.</p>
+      <ul class="tags"><li>Node.js</li><li>Express</li><li>Java</li><li>C / C++</li><li>Rust</li><li>MySQL</li></ul>
+    </div>
+    <div class="skillcard reveal">
+      <h3>Cloud & Tools</h3>
+      <p>Deploying and operating on real infrastructure, with a proper git workflow throughout.</p>
+      <ul class="tags"><li>AWS</li><li>Supabase</li><li>Firebase</li><li>Git / GitHub</li><li>Docker</li><li>React</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<footer class="contact section" id="contact">
+  <div class="contact__glow"></div>
+  <h2 class="section__title center reveal"><span class="accent-script">Contact</span> Me</h2>
+  <p class="contact__lede reveal">Tell me about your next project.</p>
+  <button class="btn-pill btn-pill--big reveal" id="copyEmail" data-email="ankitsaini00000506@gmail.com">Copy Email ⧉</button>
+
+  <div class="contact__cols">
+    <div class="reveal">
+      <h4>Email</h4>
+      <a href="mailto:ankitsaini00000506@gmail.com">ankitsaini00000506@gmail.com</a>
+      <h4>Location</h4>
+      <span>Dehradun, India</span>
+    </div>
+    <div class="reveal">
+      <h4>Profiles</h4>
+      <a href="https://github.com/ankitsaini0506" target="_blank" rel="noopener">GitHub <span class="arr">↗</span></a>
+      <a href="https://www.linkedin.com/in/ankit-saini-34011b30b/" target="_blank" rel="noopener">LinkedIn <span class="arr">↗</span></a>
+      <a href="assets/Ankit_Saini_Resume.pdf" target="_blank" rel="noopener">Resume <span class="arr">↗</span></a>
+    </div>
+  </div>
+  <p class="contact__foot">© 2026 Ankit Saini · Built with plain HTML, CSS & a lot of coffee</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
